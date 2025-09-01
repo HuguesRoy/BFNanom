@@ -1,6 +1,6 @@
-# PET Anomaly Detection with Bayesian Flow Networks (BFN)
+# Unsupervised anomaly detection using Bayesian flow networks: application to brain FDG PET in the context of Alzheimer’s disease
 
-This repository contains code for anomaly detection in PET scans using our **BFN framework**.  
+This repository contains code for anomaly detection in PET scans using our **BFN framework** (paper)[https://arxiv.org/abs/2507.17486]
 The project is structured into training, inference, and evaluation modules with clean utilities for configuration, data handling, and models.
 
 ---
