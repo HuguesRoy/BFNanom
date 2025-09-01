@@ -40,7 +40,7 @@ We provide an `environment.yml` file to reproduce the Python environment.
 ```bash
 conda env create -f environment.yml
 conda activate bayesian_flow
-
+```
 
  Note: `clinicaDL` is required for the `CapsDatasetSlice_hr`. You may need to install it manually:
 ```bash
