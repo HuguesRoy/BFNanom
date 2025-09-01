@@ -33,7 +33,7 @@ src/
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 Create and activate a Python environment (≥3.9 recommended):
 
