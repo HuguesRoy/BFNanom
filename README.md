@@ -35,24 +35,16 @@ src/
 
 ## Installation
 
-Create and activate a Python environment (≥3.9 recommended):
+We provide an `environment.yml` file to reproduce the Python environment.
 
 ```bash
-conda create -n bfn python=3.9 -y
-conda activate bfn
-```
+conda env create -f environment.yml
+conda activate bayesian_flow
 
-Install dependencies:
-
-```bash
-pip install torch torchvision torchaudio
-pip install toml
-pip install -e .
-```
 
  Note: `clinicaDL` is required for the `CapsDatasetSlice_hr`. You may need to install it manually:
 ```bash
-pip install git+https://github.com/aramis-lab/clinicaDL.git
+pip install git+https://github.com/aramis-lab/clinicaDL.git # choose the clinica_dev_branch
 ```
 
 ---
